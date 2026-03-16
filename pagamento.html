@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagamento Pix - Nike</title>
+    <link rel="stylesheet" href="carrinho.css">
+    <style>
+        .payment-box { max-width: 450px; margin: 3rem auto; text-align: center; }
+        .qr-code-img { width: 250px; background: #fff; padding: 10px; border: 1px solid #ddd; border-radius: 10px; }
+        .pix-code { background: #f4f4f4; padding: 15px; font-size: 11px; word-break: break-all; margin: 20px 0; border-radius: 5px; }
+        .copy-btn { background: #000; color: #fff; width: 100%; padding: 15px; border-radius: 30px; cursor: pointer; border: none; font-weight: bold; }
+        .timer { color: #d93025; font-size: 18px; font-weight: bold; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="cart-page__inner">
+        <div class="payment-box">
+            <div class="timer">Expira em: <span id="paymentTimer">15:00</span></div>
+            <h1>Pague com Pix</h1>
+            <p>Escaneie o QR Code abaixo:</p>
+            <img id="qrCodeImg" src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" class="qr-code-img">
+            
+            <div class="pix-code" id="pixCodeText">Gerando seu código...</div>
+            <button class="copy-btn" id="btnCopiar">Copiar Código Pix</button>
+        </div>
+    </div>
+    <script src="pagamento.js"></script>
+</body>
+</html>
